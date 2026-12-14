@@ -1,0 +1,8 @@
+[
+  {"slug": "deepseek-v4-pro-high", "model_id": "deepseek-ai/DeepSeek-V4-Pro", "display": "DeepSeek V4 Pro (reasoning: high)",
+   "bare_params": true,
+   "extra_params": {"max_tokens": 98304, "chat_template_kwargs": {"thinking": true, "reasoning_effort": "high"}}},
+  {"slug": "deepseek-v4-pro-max", "model_id": "deepseek-ai/DeepSeek-V4-Pro", "display": "DeepSeek V4 Pro (reasoning: max)",
+   "bare_params": true,
+   "extra_params": {"max_tokens": 98304, "chat_template_kwargs": {"thinking": true, "reasoning_effort": "max"}}}
+]

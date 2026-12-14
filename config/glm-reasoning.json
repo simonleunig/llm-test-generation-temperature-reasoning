@@ -1,0 +1,6 @@
+[
+  {"slug": "glm-5.2-high", "model_id": "zai-org/GLM-5.2", "display": "GLM-5.2 (reasoning: high)",
+   "extra_params": {"max_tokens": 98304, "reasoning_effort": "high"}},
+  {"slug": "glm-5.2-max", "model_id": "zai-org/GLM-5.2", "display": "GLM-5.2 (reasoning: max)",
+   "extra_params": {"max_tokens": 98304, "reasoning_effort": "max"}}
+]

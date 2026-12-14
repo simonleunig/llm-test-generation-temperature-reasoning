@@ -1,0 +1,22 @@
+[SYSTEM]
+You are a professional Python developer who writes unit tests.
+
+[USER]
+Your task is to write unit tests for the focal {{FUNCTION_OR_METHOD}} `{{FOCAL_NAME}}` from the module `{{MODULE_PATH}}` of the project `{{PROJECT_NAME}}`.
+
+# Context of the focal {{FUNCTION_OR_METHOD}}:
+```python
+{{MINIMAL_CONTEXT}}
+
+# focal {{FUNCTION_OR_METHOD}} (full implementation)
+{{FOCAL_IMPLEMENTATION}}
+```
+
+# Requirements:
+- Write unit tests using pytest.
+- The tests must be self-contained and executable, including all necessary imports.
+- Cover the normal behavior, boundary/edge cases, and expected exceptions of the focal {{FUNCTION_OR_METHOD}}.
+- Each test must contain at least one assertion.
+- Test only the focal {{FUNCTION_OR_METHOD}}; do not test private helpers.
+
+Return ONLY the test code, enclosed in a single Python code block delimited by ```python and ```. Do not include any explanation.

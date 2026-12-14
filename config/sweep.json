@@ -1,0 +1,10 @@
+[
+  {"slug": "llama-3-3-70b", "model_id": "meta-llama/Llama-3.3-70B-Instruct", "display": "Llama 3.3 70B",
+   "extra_params": {"max_tokens": 8192}},
+  {"slug": "qwen3-235b", "model_id": "Qwen/Qwen3-235B-A22B-Instruct-2507", "display": "Qwen3 235B A22B Instruct 2507",
+   "extra_params": {"max_tokens": 8192}},
+  {"slug": "deepseek-v4-pro", "model_id": "deepseek-ai/DeepSeek-V4-Pro", "display": "DeepSeek V4 Pro",
+   "extra_params": {"chat_template_kwargs": {"thinking": false}}},
+  {"slug": "glm-5.2", "model_id": "zai-org/GLM-5.2", "display": "GLM-5.2",
+   "extra_params": {"max_tokens": 98304, "reasoning_effort": "none"}}
+]
